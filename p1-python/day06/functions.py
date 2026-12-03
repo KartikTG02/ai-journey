@@ -35,4 +35,7 @@ def indian_format(n):
         pair_list.insert(0, rest[-2:])
         rest = rest[:-2]
     return ",".join(pair_list) + "," + last3
+
 print(indian_format(10000139))
+print(indian_format(199992932566))
+print(indian_format(138434564569))
